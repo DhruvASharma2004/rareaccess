@@ -5,6 +5,7 @@ a{color:#fff}a:hover{color:var(--a)}
 :focus-visible{outline:2px solid var(--a);outline-offset:3px;border-radius:3px}
 .grain{position:fixed;inset:0;z-index:30;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.top nav a,.top .home{display:inline-flex;align-items:center;min-height:44px}
 .top{position:absolute;top:0;left:0;right:0;z-index:5}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:26px;padding-bottom:26px}
 .home{font-size:10.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:#C9CEDF;text-decoration:none}
@@ -64,7 +65,7 @@ body:not(.cos) header .wrap{display:flex;align-items:center;justify-content:spac
 .logo{font:400 26px 'Instrument Serif',serif;letter-spacing:0;text-decoration:none;color:#fff}
 .dot{color:var(--accent)}
 body:not(.cos) nav{display:flex;gap:28px;flex-wrap:wrap}
-body:not(.cos) nav a{font:500 10.5px Geist,sans-serif;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:#C9CEDF}
+body:not(.cos) nav a{display:inline-flex;align-items:center;min-height:44px;font:500 10.5px Geist,sans-serif;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:#C9CEDF}
 body:not(.cos) nav a:hover{color:var(--accent)}
 body:not(.cos){background:radial-gradient(80% 40% at 90% 0%,rgba(107,74,18,.35),transparent 70%) #020308 no-repeat}
 .dossier{max-width:52rem;margin-inline:auto;padding-block:4rem 6rem;overflow-wrap:break-word;color:#D6D2C8}
