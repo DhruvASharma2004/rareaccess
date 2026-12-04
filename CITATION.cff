@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "RareAccess: rare-disease market-access evidence"
+abstract: "Market-access evidence reports for rare diseases (Fabry, Gaucher, Pompe), built from public sources."
+authors:
+  - family-names: Sharma
+    given-names: Dhruv Akhilesh
+    orcid: "https://orcid.org/0009-0008-2445-7976"
+    email: dhruva.bioin@gmail.com
+    affiliation: Dhruva
+repository-code: "https://github.com/DhruvASharma2004/rareaccess"
+url: "https://dhruvasharma2004.github.io/dhruva/"
+date-released: "2026-12-04"
+keywords:
+  - rare disease
+  - market access
+  - health economics
