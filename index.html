@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>RareAccess | Rare disease market access reports</title>
 <meta name="description" content="Read free research reports on Gaucher, Fabry and Pompe disease. Compare US therapy labels, trial findings, payer criteria and gaps in cost evidence.">
@@ -15,22 +15,43 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#020308">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
 <link rel="stylesheet" href="site.css">
 </head>
-<body>
+
+<body class="cos">
 <a class="skip" href="#reports">Skip to reports</a>
-<header><div class="wrap"><a class="logo" href="index.html">RareAccess<span class="dot">.</span></a><a href="#reports">Evidence reports</a></div></header>
+<header class="top"><div class="wrap"><a class="home" href="https://dhruvasharma2004.github.io/dhruva/">← <span>Dhruva</span> system</a><nav aria-label="Main"><a href="#reports">Reports</a><a href="#method">Method</a><a href="mailto:dhruva.bioin@gmail.com?subject=RareAccess%20feedback">Feedback</a></nav></div></header>
 <main>
-<section class="hero wrap"><p class="eyebrow">Market access research</p>
-<h1>Where does the cost evidence stop<span class="dot">?</span></h1>
-<p class="lead">Explore US therapy labels, clinical trials and coverage criteria for three rare diseases. Each report shows what an insurer documents and which amounts are still unknown.</p>
-<a class="primary" href="#reports">Read the free reports</a></section>
-<section id="reports" class="reports wrap"><div><p class="eyebrow">Research library</p><h2>Choose a disease.</h2></div>
-<div class="report-list">
-<a href="gaucher-evidence.html"><strong>Gaucher</strong><span>IV enzymes, preferred products and exceptions</span></a>
-<a href="fabry-evidence.html"><strong>Fabry</strong><span>Variant eligibility, kidney outcomes and infusion coverage</span></a>
-<a href="pompe-evidence.html"><strong>Pompe</strong><span>Late-onset trials and Lumizyme authorization</span></a>
+<section class="hero" aria-labelledby="h">
+  <canvas id="planet" data-kind="dusty" data-c1="#F4D38C" data-c2="#6B4A12" aria-hidden="true"></canvas>
+  <div class="wrap"><div class="copy">
+    <p class="kick">Planet 06 · Rare disease market access research</p>
+    <h1 id="h">Where does the cost evidence <em>stop?</em></h1>
+    <p class="lede">Free reports on Gaucher, Fabry and Pompe disease. Each one sets US therapy labels, trial results and payer criteria side by side, and marks which amounts nobody has published.</p>
+    <div class="btns"><a class="b1" href="#reports">Read the reports</a><a class="b3" href="https://github.com/DhruvASharma2004/rareaccess">Sources on GitHub</a></div>
+  </div></div>
+</section>
+<section id="reports" class="band" aria-labelledby="rh"><div class="wrap split">
+  <div><p class="kick">Research library</p><h2 id="rh">Choose a disease.</h2><p class="sub">Every claim links to its label, registry record or payer policy. Download the Markdown version or the review worksheet from inside each report.</p></div>
+  <div class="report-list">
+    <a href="gaucher-evidence.html"><span class="n">01</span><strong>Gaucher</strong><span>IV enzymes, preferred products and exceptions</span></a>
+    <a href="fabry-evidence.html"><span class="n">02</span><strong>Fabry</strong><span>Variant eligibility, kidney outcomes and infusion coverage</span></a>
+    <a href="pompe-evidence.html"><span class="n">03</span><strong>Pompe</strong><span>Late-onset trials and Lumizyme authorization</span></a>
+  </div>
+</div></section>
+<section id="method" class="band" aria-labelledby="mh"><div class="wrap split">
+  <div><p class="kick">How the reports are built</p><h2 id="mh">Sourced, dated, <em>honest about gaps.</em></h2></div>
+  <ol class="checks">
+    <li><strong>Labels first</strong>The current US prescribing information on DailyMed, with version and section.</li>
+    <li><strong>Trials as registered</strong>ClinicalTrials.gov records and the primary publication for each result quoted.</li>
+    <li><strong>Payer criteria as written</strong>What a commercial policy asks for at initial approval and renewal.</li>
+    <li><strong>Unknowns stay unknown</strong>Negotiated prices, infusion charges and member cost share are marked as not published, never estimated.</li>
+  </ol>
 </div></section>
 </main>
-<footer><div class="wrap"><p class="logo">RareAccess<span class="dot">.</span></p><p class="meta">Research use only · Independent review pending · Part of <a href="https://dhruvasharma2004.github.io/dhruva/">Dhruva</a> · <a href="mailto:dhruva.bioin@gmail.com?subject=RareAccess%20feedback">Send feedback</a></p></div></footer>
+<footer class="site"><div class="wrap"><span>RareAccess · research use only · independent review pending · a planet of the <a href="https://dhruvasharma2004.github.io/dhruva/">Dhruva</a> system</span><a href="mailto:dhruva.bioin@gmail.com?subject=RareAccess%20feedback">Send feedback</a></div></footer>
+<div class="grain" aria-hidden="true"></div>
+<script src="planet.js"></script>
 </body></html>
