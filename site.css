@@ -82,3 +82,6 @@ body:not(.cos) footer{border-top:1px solid var(--line)}
 body:not(.cos) footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:1.6rem}
 body:not(.cos) footer p{margin:0}
 @media print{html,body,body:not(.cos){background:#fff!important;color:#111}.dossier{max-width:none;padding:0;color:#111}.dossier h1,.dossier h2{color:#111}.dossier h1+p,.dossier h3{color:#6b4a12}.dossier a{color:#111}header,footer,.skip,.grain{display:none}.dossier h2,.dossier h3{break-after:avoid}}
+
+.nf{min-height:100svh;max-width:640px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;justify-content:center}
+.nf h1{margin-bottom:18px}
